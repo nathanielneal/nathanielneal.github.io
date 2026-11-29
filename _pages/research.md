@@ -15,14 +15,14 @@ Freshwater mussels in the tribe Lampsilini exhibit elaborate mantle lures that m
 My research investigates the genetic architecture underlying variation in these complex structures, particularly in *Lampsilis fasciola*, which exhibits distinct fish-like and leech-like lure phenotypes.
 
 <figure>
-  <a href="/assets/images/Lure_figure.jpg">
+  <a href="/assets/images/lure_figure_black.jpg">
     <img
-      src="/assets/images/Lure_figure.jpg"
-      alt="Alternative mantle lure phenotypes in Lampsilis fasciola"
+      src="/assets/images/lure_figure_black.jpg"
+      alt="Polymorphic mantle lure phenotypes in Lampsilis fasciola"
       style="width: 100%; height: auto;">
   </a>
   <figcaption>
-    Alternative mantle lure phenotypes in Lampsilis fasciola.
+    Polymorphic mantle lure phenotypes in Lampsilis fasciola.
   </figcaption>
 </figure>
 
